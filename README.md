@@ -1,2 +1,3 @@
-# smart-content-cms-kvbg
-A content management system for modern development workflows
+# Smart Content Cms Kvbg
+
+A content management system for modern development workflows.
